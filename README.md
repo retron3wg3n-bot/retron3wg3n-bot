@@ -12,7 +12,7 @@ and says what's there, where it is, and what's in the way, without sending anyth
 
 - **Fast:** in live tests, all 99 spoken warnings started within 1.5 seconds of the camera frame
 - **Light:** 14–28% average CPU on one laptop, with detection on a Google Coral
-- **Tested:** 114 automated tests, run on every push
+- **Tested:** automated tests run on every push
 - **Documented:** the [design document](https://github.com/retron3wg3n-bot/frigate-voice/blob/master/docs/DESIGN.md)
   covers the decisions, the rewrite that made it work, and what still needs fixing
 
